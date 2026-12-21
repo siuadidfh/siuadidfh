@@ -7,6 +7,32 @@
   </picture>
 </p>
 
+<!-- BEGIN YUNFAN_WORK -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/projects/projects-mobile-dark.svg">
+    <source media="(max-width: 760px)" srcset="./assets/projects/projects-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/projects-desktop-dark.svg">
+    <img src="./assets/projects/projects-desktop-light.svg" width="100%" alt="Projects · 项目实践">
+  </picture>
+</p>
+
+### [云帆 Work｜企业办公 Agent](https://github.com/siuadidfh/yunfan-work)
+
+把查制度、准备 OA 申请、核对金额和生成办公文件串成一条工作流。
+
+[![云帆 Work 桌面工作台，使用模拟员工与示例数据](./assets/projects/yunfan-workbench.png)](https://github.com/siuadidfh/yunfan-work)
+
+*实际桌面界面，截图来自模拟评测环境。*
+
+**我的实践：** 场景与交互设计 · 执行边界 · AI 辅助开发 · 错题驱动的评测迭代
+
+**一次迭代：** 历史 R0/R1 在 44 题、264 次模拟执行中，通过率从 **80.3% → 89.4%**。仍有 4 道题退步，因此 R1 保留为候选、未上线；这些分数不代表当前公开网页的表现。
+
+[查看项目与源码 →](https://github.com/siuadidfh/yunfan-work) · [阅读评测与迭代案例 →](https://github.com/siuadidfh/yunfan-work/blob/main/docs/evaluation.md)
+
+<!-- END YUNFAN_WORK -->
+
 <p align="center">
   <br>
   <a name="writing"></a><picture>
