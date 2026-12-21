@@ -7,6 +7,10 @@
   </picture>
 </p>
 
+平时喜欢折腾 AI，做些小工具，偶尔把想明白的事写成文章。
+
+做产品时，我关心 AI 的能力边界，也在意它能解决多少实际问题。
+
 <!-- BEGIN YUNFAN_WORK -->
 <p align="center">
   <picture>
