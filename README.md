@@ -7,9 +7,6 @@
   </picture>
 </p>
 
-我做 AI 产品和小工具，也写公众号。最近在跟一张报销单较劲。<br>
-我希望 AI 能帮我算清每一分钱，也懂得在点「提交」之前先问我一声。
-
 <!-- BEGIN YUNFAN_WORK -->
 <p align="center">
   <picture>
