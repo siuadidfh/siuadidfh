@@ -19,7 +19,13 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/yunfan-card-dark.svg">
     <img src="./assets/projects/yunfan-card-light.svg" width="280" height="146" alt="云帆 Work｜办公 Agent：制度查询、OA 申请与文件生成。查看项目与评测。">
   </picture></a>
+  <a href="https://github.com/siuadidfh/company-eval-workbench"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/eval-card-dark.svg">
+    <img src="./assets/projects/eval-card-light.svg" width="280" height="146" alt="评测工作台｜PRD 拆解、用例管理与 Agent 评测。查看项目与源码。">
+  </picture></a>
 </p>
+
+[评测工作台在线预览（只读）](https://company-eval-view-7f4b2c.liuhz110805.chatgpt.site)
 <!-- END YUNFAN_WORK -->
 
 <p align="center">
